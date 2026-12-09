@@ -7,6 +7,7 @@ Python 3, standard library only.
 
 import os
 
+# The entry itself: one line, kept within the 200-character limit.
 LINE = (
     "You Face ID me at 3 a.m. with one eye open, hit snooze nine times, "
     "and ignore me at 3% — I'm not a smartphone, I'm a hostage with notifications."
